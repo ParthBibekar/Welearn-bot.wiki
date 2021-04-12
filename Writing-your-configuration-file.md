@@ -1,4 +1,3 @@
-# Configuration file
 Your configuration file is used to store your login details, a list of your courses, as well as other preferences.
 While `welearn_bot` can function without a a configuration file (you will be prompted for essential details during runtime),
 having a configuration file saves a lot of effort, and enables you to automate the program.

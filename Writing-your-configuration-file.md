@@ -75,3 +75,19 @@ WeLearn
 ```
 The `ignore` key stores a list of comma separated file extensions which you want the script to ignore while downloading.
 This may be useful if you don't want to download large files such as video or audio files.
+
+### Google Calendar
+This section contains keys needed to connect with Google Calendar. Google Calendar integration is completely optional, so you
+can skip this section if you wish. Follow the instructions on obtaining a `client_id` and `client_secret`, and fill in this section 
+as follows.
+```
+[gcal]
+client_id = xxxxxxxxxxxxxxx.apps.googleusercontent.com
+client_secret = xxxxxxxxxxxxxxxxx
+```
+
+If you want your events to be saved to a calendar other than your primary one, go to Google Calendar, open your chosen calendar's
+settings, scroll down to "Integrate calendar" and copy the "Calendar ID". Add the following key under the `[gcal]` section.
+```
+calendar_id = c_xxxxxxxxxxxxxxxxxxxxxxxxxx@group.calendar.google.com
+``` 

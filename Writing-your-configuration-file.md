@@ -78,8 +78,8 @@ This may be useful if you don't want to download large files such as video or au
 
 ### Google Calendar
 This section contains keys needed to connect with Google Calendar. Google Calendar integration is completely optional, so you
-can skip this section if you wish. Follow the instructions on obtaining a `client_id` and `client_secret`, and fill in this section 
-as follows.
+can skip this section if you wish. Follow the [instructions](https://github.com/ParthBibekar/Welearn-bot/wiki/Google-Calendar-integration) 
+on obtaining a `client_id` and `client_secret`, and fill in this section as follows.
 ```
 [gcal]
 client_id = xxxxxxxxxxxxxxx.apps.googleusercontent.com
@@ -90,4 +90,4 @@ If you want your events to be saved to a calendar other than your primary one, g
 settings, scroll down to "Integrate calendar" and copy the "Calendar ID". Add the following key under the `[gcal]` section.
 ```
 calendar_id = c_xxxxxxxxxxxxxxxxxxxxxxxxxx@group.calendar.google.com
-``` 
+```

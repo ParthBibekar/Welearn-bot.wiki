@@ -41,6 +41,14 @@ user_courses = moodle.server(ServerFunctions.USER_COURSES, userid=userid)
 # Fetch all resource records
 resources = moodle.server(ServerFunctions.RESOURCES)
 
+# For downloading a file from the server, use the MoodleClient.response(url, **data) function to get
+# your binary file data. You also need to pass the token again.
+fileurl = "https:// ... / ... .pdf"
+filepath = "course/ ... .pdf"
+response = moodle.response(fileurl, token=token)
+with open(filepath, "wb") as download:
+        download.write(response.content)
+
 # Fetch all assignment records
 assignments = moodle.server(ServerFunctions.ASSIGNMENTS)
 ...

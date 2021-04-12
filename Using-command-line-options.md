@@ -1,4 +1,3 @@
-# Command line options
 After you've installed `welearn_bot`, say using `pip install welearn-bot-iiserkol`, you can run `welearn_bot -h` in the command line
 to get the following help message. This gives a summary of the commands and options which you can use.
 ```

@@ -1,1 +1,0 @@
-welearn-bot-iiserkol on [PyPi](https://pypi.org/project/welearn-bot-iiserkol/)

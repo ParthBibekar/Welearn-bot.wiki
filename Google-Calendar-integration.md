@@ -35,3 +35,7 @@ welearn_bot --dueassignments --gcalendar assignments ALL
 welearn_bot -dc a ALL
 ```
 Note that the event created in your calendar will extend from one hour before the due date and time, up to the exact due time.
+
+See the relevant sections in 
+- [Using command line options](https://github.com/ParthBibekar/Welearn-bot/wiki/Using-command-line-options#gcalendar)
+- [Writing your configuration file](https://github.com/ParthBibekar/Welearn-bot/wiki/Writing-your-configuration-file#google-calendar)

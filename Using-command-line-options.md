@@ -1,7 +1,7 @@
 After you've installed `welearn_bot`, say using `pip install welearn-bot-iiserkol`, you can run `welearn_bot -h` in the command line
 to get the following help message. This gives a summary of the commands and options which you can use.
 ```
-usage: welearn_bot [-h] [-d] [-i [IGNORETYPES ...]] [-f] [-p PATHPREFIX] action [courses ...]
+usage: welearn_bot [-h] [-d] [-c] [-i [IGNORETYPES ...]] [-f] [-p PATHPREFIX] action [courses ...]
 
 A command line client for interacting with WeLearn.
 
@@ -18,6 +18,7 @@ positional arguments:
 optional arguments:
   -h, --help            show this help message and exit
   -d, --dueassignments  show only due assignments with the 'assignments' action
+  -c, --gcalendar       add due assignments to Google Calendar with the 'assignments' action
   -i [IGNORETYPES ...], --ignoretypes [IGNORETYPES ...]
                         ignores the specified extensions when downloading, overrides .welearnrc
   -f, --forcedownload   force download files even if already downloaded/ignored
@@ -116,6 +117,19 @@ The following are equivalent.
 ```
 welearn --dueassignments assignments ALL
 welearn -d a ALL
+```
+
+### gcalendar
+The `--gcalendar` command line flag invokes the Google Calendar API and adds your due assignments to your Google Calendar.
+Each assignment is given an event with the title of your course and the assignment name, along with your assignment details in the body.
+The start time of the event is set to one hour before the deadline, and the end time is the deadline itself.
+See the [Google Calendar integration](https://github.com/ParthBibekar/Welearn-bot/wiki/Google-Calendar-integration) article on how
+to get started. Note that you _must_ have a proper configuration before using this flag.
+
+The following are equiavelent.
+```
+welearn_bot --dueassignments --gcalendar assignments ALL
+welearn_bot -dc a ALL
 ```
 
 ## urls

@@ -32,7 +32,7 @@ if not token:
 
 # Fetch site info records
 site_info = moodle.server(ServerFunctions.SITE_INFO)
-userfullname = info['fullname']
+userfullname = site_info['fullname']
 userid = site_info["userid"]
 
 # Fetch user enrolled courses
@@ -54,7 +54,7 @@ assignments = moodle.server(ServerFunctions.ASSIGNMENTS)
 ...
 # Iterate through all courses with assignments
 for course in assignments['courses']:
-    # Iterate through all assignemnts in a particular course
+    # Iterate through all assignments in a particular course
     for assignment in course['assignments']:
         assignment_id = assignment["id"]
         # Get assignment status information

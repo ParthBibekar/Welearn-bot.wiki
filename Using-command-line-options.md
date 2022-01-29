@@ -24,6 +24,8 @@ optional arguments:
   -i [IGNORETYPES ...], --ignoretypes [IGNORETYPES ...]
                         ignores the specified extensions when downloading, overrides .welearnrc
   -f, --forcedownload   force download files even if already downloaded/ignored
+  -m, --missingdownload
+                        re-download those files which were downloaded earlier but deleted/moved from their location
   -p PATHPREFIX, --pathprefix PATHPREFIX
                         save the downloads to a custom path, overrides .welearnrc
 ```
@@ -94,9 +96,12 @@ welearn_bot files ALL --ignore mp4 mkv
 welearn_bot f ALL -i mp4 mkv
 ```
 
-### force
-The `--force` command line flag will force all downloads, regardless of whether the resource has already been downloaded, or whether
+### forcedownload
+The `--forcedownload` command line flag will force all downloads, regardless of whether the resource has already been downloaded, or whether
 the particular filetype is set to be ignored.
+
+### missingdownload
+The `--missingdownload` command line flag will re-download files which were already downloaded by `welearn_bot` at some point, but are no longer present (perhaps subsequently deleted/moved). Without this flag, such missing files are ignored, and **not** downloaded.
 
 ## assignments
 This action will list all the assignments, both past and present, in the specified courses. It will also download any "attachments" -

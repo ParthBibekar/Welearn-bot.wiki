@@ -106,6 +106,9 @@ the particular filetype is set to be ignored.
 ### missingdownload
 The `--missingdownload` command line flag will re-download files which were already downloaded by `welearn_bot` at some point, but are no longer present (perhaps subsequently deleted/moved). Without this flag, such missing files are ignored, and **not** downloaded.
 
+### verbose
+When downloading files, `welearn_bot` will let you know how many files are missing or have been ignored. You can rerun the same command with the `--verbose` flag to list these files.
+
 ## assignments
 This action will list all the assignments, both past and present, in the specified courses. It will also download any "attachments" -
 resources which are attached to the assignment page. For example, 
